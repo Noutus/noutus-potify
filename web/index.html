@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Noutuspotify</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23143f4a'/><path d='M6 9h7l2 3h11v13H6z' fill='%23f0b429'/></svg>">
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<header>
+  <h1>Noutuspotify</h1>
+  <input id="zoek" type="search" placeholder="Zoek op artiest, titel, album of oud genre" aria-label="Zoeken">
+  <span id="melding" role="status"></span>
+  <button id="sync">Synchroniseren</button>
+  <button id="playlists" class="hoofd">Playlists bijwerken</button>
+  <button id="open-instellingen">Instellingen</button>
+</header>
+<nav id="bakken" aria-label="Filters"></nav>
+<main>
+  <div id="lijstkop"><span id="aantal"></span><button id="nieuw">Nummer toevoegen</button></div>
+  <div id="lijst" tabindex="0" role="listbox" aria-multiselectable="true" aria-label="Nummers"><div id="hoogte"><div id="rijen"></div></div></div>
+  <div id="leeg" hidden></div>
+</main>
+<aside id="paneel" aria-label="Geselecteerd nummer"></aside>
+<footer id="speler" hidden>
+  <button id="vorige" aria-label="Vorige">⏮</button><button id="pauze" class="hoofd" aria-label="Pauzeren">⏸</button><button id="volgende" aria-label="Volgende">⏭</button>
+  <div id="nu"><strong></strong><span></span></div>
+  <progress id="tijd" max="1" value="0" aria-label="Voortgang"></progress>
+  <div id="video" hidden><div id="yt"></div></div>
+  <audio id="audio"></audio>
+</footer>
+<dialog id="venster"></dialog>
+<script src="/web/app.js"></script>
+</body>
+</html>
